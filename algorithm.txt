@@ -1,0 +1,33 @@
+Steps:
+
+Start.
+
+Read the sentence.
+
+Initialize three counters:
+
+length_counter ← 0
+
+word_counter ← 0
+
+vowel_counter ← 0
+
+Define the set of vowels as {a, e, i, o, u, A, E, I, O, U}.
+
+For each character in the sentence:
+
+Increase length_counter by 1.
+
+If the character is in the set of vowels, increase vowel_counter by 1.
+
+Count the words by splitting the sentence at spaces, then set word_counter to that count.
+
+Display:
+
+"Length of the sentence = ", length_counter
+
+"Number of words = ", word_counter
+
+"Number of vowels = ", vowel_counter
+
+Stop.
